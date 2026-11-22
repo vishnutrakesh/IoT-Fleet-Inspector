@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+.env
+.pio/
+firmware/esp32_node/include/bench.h
+broker/private/

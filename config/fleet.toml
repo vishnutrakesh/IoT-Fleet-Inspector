@@ -1,0 +1,72 @@
+[fleet]
+operating_mode = "simulation"
+sample_seconds = 1.0
+ambient_c = 21.0
+
+[[nodes]]
+id = "sim-01"
+name = "Atlas"
+location = "Rack A · 01"
+source = "simulated"
+base_w = 54.0
+
+[[nodes]]
+id = "sim-02"
+name = "Vega"
+location = "Rack A · 02"
+source = "simulated"
+base_w = 61.0
+
+[[nodes]]
+id = "sim-03"
+name = "Orion"
+location = "Rack B · 01"
+source = "simulated"
+base_w = 48.0
+
+[[nodes]]
+id = "esp-01"
+name = "Bench ESP32"
+location = "Hardware bench"
+source = "physical"
+
+[policy]
+setpoint_c = 26.0
+temp_warn = 28.0
+temp_crit = 32.0
+temp_hyst = 0.8
+humidity_low_crit = 20.0
+humidity_low = 30.0
+humidity_high = 65.0
+humidity_high_crit = 80.0
+humidity_hyst = 3.0
+power_warn = 85.0
+power_crit = 115.0
+power_hyst = 5.0
+air_warn = 0.72
+air_crit = 0.30
+air_hyst = 0.12
+rpm_ratio_warn = 0.64
+rpm_ratio_crit = 0.27
+rpm_hyst = 0.08
+rated_rpm = 3800
+pwm_min = 32
+pwm_idle = 42
+pwm_fallback = 75
+pwm_max = 100
+gain = 12.0
+ramp_per_s = 8.0
+persistence = 3
+trend_window_s = 8
+trend_c_per_s = 0.065
+stale_s = 6
+offline_s = 12
+verify_s = 8
+deadline_s = 40
+cmd_ttl_s = 8
+retry_s = 2
+max_retries = 2
+fan_settle_s = 3
+max_jump_c_per_s = 5.0
+frozen_s = 90
+alert_minimum = "WARNING"
