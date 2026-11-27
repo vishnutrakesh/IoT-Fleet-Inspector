@@ -1,0 +1,2 @@
+incident_id,node,detected_utc,last_detected_utc,severity,kind,likely_cause,confidence,status,outcome,requires_human,acknowledged_utc,closed_utc,closure_note,verification_reason
+INC-79C00F74962F,sim-01,2026-11-22T11:09:43Z,2026-11-22T11:10:55Z,CRITICAL,thermal,Heat load exceeds current cooling,0.78,ESCALATED,UNRESOLVED,True,,,,"Verify temperature, trend, actual rotation, airflow and any implicated electrical load"

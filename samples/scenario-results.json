@@ -1,0 +1,184 @@
+[
+  {
+    "scenario": "S1",
+    "title": "Overheating and recovery",
+    "source": "simulated",
+    "duration_s": 110,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "thermal",
+        "outcome": "RECOVERED",
+        "status": "RESOLVED"
+      },
+      {
+        "node": "sim-01",
+        "kind": "thermal",
+        "outcome": "RECOVERED",
+        "status": "RESOLVED"
+      }
+    ]
+  },
+  {
+    "scenario": "S2",
+    "title": "Blocked intake with a turning fan",
+    "source": "simulated",
+    "duration_s": 75,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "thermal",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      },
+      {
+        "node": "sim-01",
+        "kind": "airflow",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      }
+    ]
+  },
+  {
+    "scenario": "S3",
+    "title": "Fan degradation",
+    "source": "simulated",
+    "duration_s": 75,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "thermal",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      },
+      {
+        "node": "sim-01",
+        "kind": "fan",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      }
+    ]
+  },
+  {
+    "scenario": "S4",
+    "title": "Abnormal electrical load",
+    "source": "simulated",
+    "duration_s": 70,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "thermal",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      },
+      {
+        "node": "sim-01",
+        "kind": "power",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      }
+    ]
+  },
+  {
+    "scenario": "S5",
+    "title": "Environmental humidity",
+    "source": "simulated",
+    "duration_s": 70,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "humidity",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      }
+    ]
+  },
+  {
+    "scenario": "S6",
+    "title": "Temperature sensor disconnected",
+    "source": "simulated",
+    "duration_s": 25,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "sensor:temperature_c",
+        "outcome": "INCONCLUSIVE",
+        "status": "OPEN"
+      }
+    ]
+  },
+  {
+    "scenario": "S7",
+    "title": "Network isolation and local fallback",
+    "source": "simulated",
+    "duration_s": 22,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "connectivity",
+        "outcome": "INCONCLUSIVE",
+        "status": "OPEN"
+      }
+    ]
+  },
+  {
+    "scenario": "S8",
+    "title": "Cooling cannot overcome heat input",
+    "source": "simulated",
+    "duration_s": 75,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "thermal",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      }
+    ]
+  },
+  {
+    "scenario": "S9",
+    "title": "Early rising trend",
+    "source": "simulated",
+    "duration_s": 24,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "thermal",
+        "outcome": "INCONCLUSIVE",
+        "status": "OPEN"
+      }
+    ]
+  },
+  {
+    "scenario": "S10",
+    "title": "Independent concurrent faults",
+    "source": "simulated",
+    "duration_s": 65,
+    "incidents": [
+      {
+        "node": "sim-01",
+        "kind": "humidity",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      },
+      {
+        "node": "sim-02",
+        "kind": "airflow",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      },
+      {
+        "node": "sim-02",
+        "kind": "thermal",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      },
+      {
+        "node": "sim-02",
+        "kind": "power",
+        "outcome": "UNRESOLVED",
+        "status": "ESCALATED"
+      }
+    ]
+  }
+]

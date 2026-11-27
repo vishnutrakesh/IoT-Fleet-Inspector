@@ -1,0 +1,923 @@
+{
+  "id": "INC-79C00F74962F",
+  "node": "sim-01",
+  "kind": "thermal",
+  "opened": 1795345783.0,
+  "last_seen": 1795345855.0,
+  "severity": "CRITICAL",
+  "status": "ESCALATED",
+  "outcome": "UNRESOLVED",
+  "diagnosis": {
+    "kind": "thermal",
+    "suspected_cause": "Heat load exceeds current cooling",
+    "ranked_causes": [
+      {
+        "cause": "Heat load exceeds current cooling",
+        "confidence": 0.78
+      },
+      {
+        "cause": "Warm ambient air or an unsuitable setpoint",
+        "confidence": 0.43
+      }
+    ],
+    "evidence": [
+      "temperature_c = 36.552 (good)",
+      "airflow_m_s = 2.903 (good)",
+      "fan_rpm = 3800 (good)",
+      "power_w = 58.75 (good)",
+      "Applied PWM 100%, measured/expected RPM ratio 1.0",
+      "Temperature trend -0.000 \u00b0C/s"
+    ],
+    "confidence": 0.78,
+    "severity": "CRITICAL",
+    "affected_parameters": [
+      "temperature_c",
+      "airflow_m_s",
+      "fan_rpm",
+      "power_w"
+    ],
+    "recommended_actions": [
+      "Apply bounded cooling when permitted. Verify temperature, airflow and measured RPM."
+    ],
+    "constraints": [
+      "Fan PWM is the only controllable actuator."
+    ],
+    "requires_human": true,
+    "explanation": "The temperature and cooling measurements are correlated with the recent slope and electrical load.",
+    "measurements": {
+      "t": 1795345855.0,
+      "values": {
+        "temperature_c": 36.552,
+        "humidity_rh_pct": 46.15,
+        "airflow_m_s": 2.903,
+        "voltage_v": 12.01,
+        "current_a": 4.892,
+        "power_w": 58.75,
+        "fan_rpm": 3800
+      },
+      "raw_values": {
+        "temperature_c": 36.552,
+        "humidity_rh_pct": 46.15,
+        "airflow_m_s": 2.903,
+        "voltage_v": 12.01,
+        "current_a": 4.892,
+        "power_w": 58.75,
+        "fan_rpm": 3800
+      },
+      "filtered": {
+        "temperature_c": 36.554,
+        "humidity_rh_pct": 46.16,
+        "airflow_m_s": 2.903,
+        "voltage_v": 12.011,
+        "current_a": 4.9,
+        "power_w": 58.86,
+        "fan_rpm": 3800
+      },
+      "quality": {
+        "temperature_c": "GOOD",
+        "humidity_rh_pct": "GOOD",
+        "airflow_m_s": "GOOD",
+        "voltage_v": "GOOD",
+        "current_a": "GOOD",
+        "power_w": "GOOD",
+        "fan_rpm": "GOOD"
+      },
+      "states": {
+        "temperature_c": "CRITICAL",
+        "airflow_m_s": "NORMAL",
+        "power_w": "NORMAL",
+        "humidity_rh_pct": "NORMAL",
+        "fan_rpm": "NORMAL",
+        "voltage_v": "NORMAL",
+        "current_a": "NORMAL",
+        "trend": "NORMAL"
+      },
+      "slope_c_s": -0.0002166666666666354,
+      "rpm_ratio": 1.0,
+      "actuator": {
+        "fan_pwm_pct": 100,
+        "mode": "AUTO",
+        "local_override": "Emergency thermal protection"
+      },
+      "source": "simulated",
+      "sequence": 87,
+      "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+    },
+    "node_id": "sim-01",
+    "incident_id": "INC-79C00F74962F"
+  },
+  "baseline": {
+    "t": 1795345783.0,
+    "values": {
+      "temperature_c": 30.928,
+      "humidity_rh_pct": 46.18,
+      "airflow_m_s": 1.486,
+      "voltage_v": 12.014,
+      "current_a": 4.67,
+      "power_w": 56.1,
+      "fan_rpm": 1941
+    },
+    "raw_values": {
+      "temperature_c": 30.928,
+      "humidity_rh_pct": 46.18,
+      "airflow_m_s": 1.486,
+      "voltage_v": 12.014,
+      "current_a": 4.67,
+      "power_w": 56.1,
+      "fan_rpm": 1941
+    },
+    "filtered": {
+      "temperature_c": 29.331,
+      "humidity_rh_pct": 46.19,
+      "airflow_m_s": 1.326,
+      "voltage_v": 12.015,
+      "current_a": 4.63,
+      "power_w": 55.63,
+      "fan_rpm": 1731
+    },
+    "quality": {
+      "temperature_c": "GOOD",
+      "humidity_rh_pct": "GOOD",
+      "airflow_m_s": "GOOD",
+      "voltage_v": "GOOD",
+      "current_a": "GOOD",
+      "power_w": "GOOD",
+      "fan_rpm": "GOOD"
+    },
+    "states": {
+      "temperature_c": "NORMAL",
+      "airflow_m_s": "NORMAL",
+      "power_w": "NORMAL",
+      "humidity_rh_pct": "NORMAL",
+      "fan_rpm": "NORMAL",
+      "voltage_v": "NORMAL",
+      "current_a": "NORMAL",
+      "trend": "WARNING"
+    },
+    "slope_c_s": 0.6844666666666667,
+    "rpm_ratio": 0.8806715063520871,
+    "actuator": {
+      "fan_pwm_pct": 58,
+      "mode": "AUTO",
+      "local_override": null
+    },
+    "source": "simulated",
+    "sequence": 15,
+    "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+  },
+  "verification": {
+    "window_s": 8,
+    "deadline_s": 40,
+    "stable_since": null,
+    "samples": 0,
+    "last_sample": 1795345855.0,
+    "after": {
+      "t": 1795345855.0,
+      "values": {
+        "temperature_c": 36.552,
+        "humidity_rh_pct": 46.15,
+        "airflow_m_s": 2.903,
+        "voltage_v": 12.01,
+        "current_a": 4.892,
+        "power_w": 58.75,
+        "fan_rpm": 3800
+      },
+      "raw_values": {
+        "temperature_c": 36.552,
+        "humidity_rh_pct": 46.15,
+        "airflow_m_s": 2.903,
+        "voltage_v": 12.01,
+        "current_a": 4.892,
+        "power_w": 58.75,
+        "fan_rpm": 3800
+      },
+      "filtered": {
+        "temperature_c": 36.554,
+        "humidity_rh_pct": 46.16,
+        "airflow_m_s": 2.903,
+        "voltage_v": 12.011,
+        "current_a": 4.9,
+        "power_w": 58.86,
+        "fan_rpm": 3800
+      },
+      "quality": {
+        "temperature_c": "GOOD",
+        "humidity_rh_pct": "GOOD",
+        "airflow_m_s": "GOOD",
+        "voltage_v": "GOOD",
+        "current_a": "GOOD",
+        "power_w": "GOOD",
+        "fan_rpm": "GOOD"
+      },
+      "states": {
+        "temperature_c": "CRITICAL",
+        "airflow_m_s": "NORMAL",
+        "power_w": "NORMAL",
+        "humidity_rh_pct": "NORMAL",
+        "fan_rpm": "NORMAL",
+        "voltage_v": "NORMAL",
+        "current_a": "NORMAL",
+        "trend": "NORMAL"
+      },
+      "slope_c_s": -0.0002166666666666354,
+      "rpm_ratio": 1.0,
+      "actuator": {
+        "fan_pwm_pct": 100,
+        "mode": "AUTO",
+        "local_override": "Emergency thermal protection"
+      },
+      "source": "simulated",
+      "sequence": 87,
+      "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+    },
+    "reason": "Verify temperature, trend, actual rotation, airflow and any implicated electrical load",
+    "worst": 36.556,
+    "last_command": {
+      "id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+      "status": "acknowledged"
+    }
+  },
+  "ack": null,
+  "note": null,
+  "closed": null,
+  "timeline": [
+    {
+      "id": 10,
+      "t": 1795345783.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": null,
+      "type": "INCIDENT_OPENED",
+      "detail": {
+        "kind": "thermal",
+        "suspected_cause": "Developing upward temperature trend",
+        "ranked_causes": [
+          {
+            "cause": "Developing upward temperature trend",
+            "confidence": 0.7
+          },
+          {
+            "cause": "Rising ambient temperature or load",
+            "confidence": 0.35
+          }
+        ],
+        "evidence": [
+          "temperature_c = 30.928 (good)",
+          "airflow_m_s = 1.486 (good)",
+          "fan_rpm = 1941 (good)",
+          "power_w = 56.1 (good)",
+          "Applied PWM 58%, measured/expected RPM ratio 0.8806715063520871",
+          "Temperature trend +0.684 \u00b0C/s"
+        ],
+        "confidence": 0.7,
+        "severity": "WARNING",
+        "affected_parameters": [
+          "temperature_c",
+          "airflow_m_s",
+          "fan_rpm",
+          "power_w"
+        ],
+        "recommended_actions": [
+          "Apply bounded cooling when permitted. Verify temperature, airflow and measured RPM."
+        ],
+        "constraints": [
+          "Fan PWM is the only controllable actuator."
+        ],
+        "requires_human": false,
+        "explanation": "The temperature and cooling measurements are correlated with the recent slope and electrical load.",
+        "measurements": {
+          "t": 1795345783.0,
+          "values": {
+            "temperature_c": 30.928,
+            "humidity_rh_pct": 46.18,
+            "airflow_m_s": 1.486,
+            "voltage_v": 12.014,
+            "current_a": 4.67,
+            "power_w": 56.1,
+            "fan_rpm": 1941
+          },
+          "raw_values": {
+            "temperature_c": 30.928,
+            "humidity_rh_pct": 46.18,
+            "airflow_m_s": 1.486,
+            "voltage_v": 12.014,
+            "current_a": 4.67,
+            "power_w": 56.1,
+            "fan_rpm": 1941
+          },
+          "filtered": {
+            "temperature_c": 29.331,
+            "humidity_rh_pct": 46.19,
+            "airflow_m_s": 1.326,
+            "voltage_v": 12.015,
+            "current_a": 4.63,
+            "power_w": 55.63,
+            "fan_rpm": 1731
+          },
+          "quality": {
+            "temperature_c": "GOOD",
+            "humidity_rh_pct": "GOOD",
+            "airflow_m_s": "GOOD",
+            "voltage_v": "GOOD",
+            "current_a": "GOOD",
+            "power_w": "GOOD",
+            "fan_rpm": "GOOD"
+          },
+          "states": {
+            "temperature_c": "NORMAL",
+            "airflow_m_s": "NORMAL",
+            "power_w": "NORMAL",
+            "humidity_rh_pct": "NORMAL",
+            "fan_rpm": "NORMAL",
+            "voltage_v": "NORMAL",
+            "current_a": "NORMAL",
+            "trend": "WARNING"
+          },
+          "slope_c_s": 0.6844666666666667,
+          "rpm_ratio": 0.8806715063520871,
+          "actuator": {
+            "fan_pwm_pct": 58,
+            "mode": "AUTO",
+            "local_override": null
+          },
+          "source": "simulated",
+          "sequence": 15,
+          "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+        },
+        "node_id": "sim-01",
+        "incident_id": "INC-79C00F74962F"
+      }
+    },
+    {
+      "id": 11,
+      "t": 1795345783.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": "8008f462-808c-4925-a36e-4c70c123585b",
+      "type": "COMMAND_REQUESTED",
+      "detail": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "8008f462-808c-4925-a36e-4c70c123585b",
+        "issued_at": "2026-11-22T11:09:43Z",
+        "expires_at": "2026-11-22T11:09:51Z",
+        "action": "SET_FAN_PWM",
+        "target_pwm_pct": 66,
+        "reason": "Thermal control",
+        "mode": "AUTO"
+      }
+    },
+    {
+      "id": 12,
+      "t": 1795345783.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": "8008f462-808c-4925-a36e-4c70c123585b",
+      "type": "COMMAND_ACKNOWLEDGED",
+      "detail": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "8008f462-808c-4925-a36e-4c70c123585b",
+        "timestamp": "2026-11-22T11:09:43Z",
+        "accepted": true,
+        "applied_pwm_pct": 66,
+        "fan_rpm": 1941.0,
+        "reason": "applied"
+      }
+    },
+    {
+      "id": 14,
+      "t": 1795345783.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": null,
+      "type": "VERIFICATION_INCONCLUSIVE",
+      "detail": {
+        "window_s": 8,
+        "deadline_s": 40,
+        "stable_since": null,
+        "samples": 0,
+        "last_sample": 1795345783.0,
+        "after": {
+          "t": 1795345783.0,
+          "values": {
+            "temperature_c": 30.928,
+            "humidity_rh_pct": 46.18,
+            "airflow_m_s": 1.486,
+            "voltage_v": 12.014,
+            "current_a": 4.67,
+            "power_w": 56.1,
+            "fan_rpm": 1941
+          },
+          "raw_values": {
+            "temperature_c": 30.928,
+            "humidity_rh_pct": 46.18,
+            "airflow_m_s": 1.486,
+            "voltage_v": 12.014,
+            "current_a": 4.67,
+            "power_w": 56.1,
+            "fan_rpm": 1941
+          },
+          "filtered": {
+            "temperature_c": 29.331,
+            "humidity_rh_pct": 46.19,
+            "airflow_m_s": 1.326,
+            "voltage_v": 12.015,
+            "current_a": 4.63,
+            "power_w": 55.63,
+            "fan_rpm": 1731
+          },
+          "quality": {
+            "temperature_c": "GOOD",
+            "humidity_rh_pct": "GOOD",
+            "airflow_m_s": "GOOD",
+            "voltage_v": "GOOD",
+            "current_a": "GOOD",
+            "power_w": "GOOD",
+            "fan_rpm": "GOOD"
+          },
+          "states": {
+            "temperature_c": "NORMAL",
+            "airflow_m_s": "NORMAL",
+            "power_w": "NORMAL",
+            "humidity_rh_pct": "NORMAL",
+            "fan_rpm": "NORMAL",
+            "voltage_v": "NORMAL",
+            "current_a": "NORMAL",
+            "trend": "WARNING"
+          },
+          "slope_c_s": 0.6844666666666667,
+          "rpm_ratio": 0.8806715063520871,
+          "actuator": {
+            "fan_pwm_pct": 58,
+            "mode": "AUTO",
+            "local_override": null
+          },
+          "source": "simulated",
+          "sequence": 15,
+          "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+        },
+        "reason": "Insufficient valid evidence. Verify temperature, trend, actual rotation, airflow and any implicated electrical load",
+        "worst": 30.928,
+        "last_command": {
+          "id": "8008f462-808c-4925-a36e-4c70c123585b",
+          "status": "acknowledged"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "t": 1795345784.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": null,
+      "type": "DIAGNOSIS_REVISED",
+      "detail": {
+        "kind": "thermal",
+        "suspected_cause": "Heat load exceeds current cooling",
+        "ranked_causes": [
+          {
+            "cause": "Heat load exceeds current cooling",
+            "confidence": 0.78
+          },
+          {
+            "cause": "Warm ambient air or an unsuitable setpoint",
+            "confidence": 0.43
+          }
+        ],
+        "evidence": [
+          "temperature_c = 32.188 (good)",
+          "airflow_m_s = 1.678 (good)",
+          "fan_rpm = 2193 (good)",
+          "power_w = 56.57 (good)",
+          "Applied PWM 66%, measured/expected RPM ratio 0.8744019138755981",
+          "Temperature trend +0.952 \u00b0C/s"
+        ],
+        "confidence": 0.78,
+        "severity": "CRITICAL",
+        "affected_parameters": [
+          "temperature_c",
+          "airflow_m_s",
+          "fan_rpm",
+          "power_w"
+        ],
+        "recommended_actions": [
+          "Apply bounded cooling when permitted. Verify temperature, airflow and measured RPM."
+        ],
+        "constraints": [
+          "Fan PWM is the only controllable actuator."
+        ],
+        "requires_human": false,
+        "explanation": "The temperature and cooling measurements are correlated with the recent slope and electrical load.",
+        "measurements": {
+          "t": 1795345784.0,
+          "values": {
+            "temperature_c": 32.188,
+            "humidity_rh_pct": 46.17,
+            "airflow_m_s": 1.678,
+            "voltage_v": 12.013,
+            "current_a": 4.709,
+            "power_w": 56.57,
+            "fan_rpm": 2193
+          },
+          "raw_values": {
+            "temperature_c": 32.188,
+            "humidity_rh_pct": 46.17,
+            "airflow_m_s": 1.678,
+            "voltage_v": 12.013,
+            "current_a": 4.709,
+            "power_w": 56.57,
+            "fan_rpm": 2193
+          },
+          "filtered": {
+            "temperature_c": 30.928,
+            "humidity_rh_pct": 46.18,
+            "airflow_m_s": 1.486,
+            "voltage_v": 12.014,
+            "current_a": 4.67,
+            "power_w": 56.1,
+            "fan_rpm": 1941
+          },
+          "quality": {
+            "temperature_c": "GOOD",
+            "humidity_rh_pct": "GOOD",
+            "airflow_m_s": "GOOD",
+            "voltage_v": "GOOD",
+            "current_a": "GOOD",
+            "power_w": "GOOD",
+            "fan_rpm": "GOOD"
+          },
+          "states": {
+            "temperature_c": "CRITICAL",
+            "airflow_m_s": "NORMAL",
+            "power_w": "NORMAL",
+            "humidity_rh_pct": "NORMAL",
+            "fan_rpm": "NORMAL",
+            "voltage_v": "NORMAL",
+            "current_a": "NORMAL",
+            "trend": "WARNING"
+          },
+          "slope_c_s": 0.9516500000000002,
+          "rpm_ratio": 0.8744019138755981,
+          "actuator": {
+            "fan_pwm_pct": 66,
+            "mode": "AUTO",
+            "local_override": null
+          },
+          "source": "simulated",
+          "sequence": 16,
+          "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+        },
+        "node_id": "sim-01",
+        "incident_id": "INC-79C00F74962F"
+      }
+    },
+    {
+      "id": 18,
+      "t": 1795345784.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+      "type": "COMMAND_REQUESTED",
+      "detail": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+        "issued_at": "2026-11-22T11:09:44Z",
+        "expires_at": "2026-11-22T11:09:52Z",
+        "action": "SET_FAN_PWM",
+        "target_pwm_pct": 100,
+        "reason": "Emergency thermal protection",
+        "mode": "AUTO"
+      }
+    },
+    {
+      "id": 19,
+      "t": 1795345784.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+      "type": "COMMAND_ACKNOWLEDGED",
+      "detail": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+        "timestamp": "2026-11-22T11:09:44Z",
+        "accepted": true,
+        "applied_pwm_pct": 100,
+        "fan_rpm": 2193.0,
+        "reason": "applied"
+      }
+    },
+    {
+      "id": 20,
+      "t": 1795345784.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": "8008f462-808c-4925-a36e-4c70c123585b",
+      "type": "ACTUATOR_INCONCLUSIVE",
+      "detail": {
+        "ack_time": 1795345783,
+        "pwm": 66,
+        "window_s": 8,
+        "deadline_s": 40,
+        "stable_since": null,
+        "last_t": 1795345784.0,
+        "rpm_at_ack": 1941.0,
+        "after": {
+          "t": 1795345784.0,
+          "fan_rpm": 2193,
+          "airflow_m_s": 1.678,
+          "temperature_c": 32.188,
+          "pwm": 66
+        },
+        "reason": "A different target superseded this command during its observation window"
+      }
+    },
+    {
+      "id": 22,
+      "t": 1795345785.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": null,
+      "type": "VERIFICATION_OBSERVING",
+      "detail": {
+        "window_s": 8,
+        "deadline_s": 40,
+        "stable_since": null,
+        "samples": 0,
+        "last_sample": 1795345785.0,
+        "after": {
+          "t": 1795345785.0,
+          "values": {
+            "temperature_c": 32.938,
+            "humidity_rh_pct": 46.16,
+            "airflow_m_s": 2.223,
+            "voltage_v": 12.011,
+            "current_a": 4.899,
+            "power_w": 58.85,
+            "fan_rpm": 2908
+          },
+          "raw_values": {
+            "temperature_c": 32.938,
+            "humidity_rh_pct": 46.16,
+            "airflow_m_s": 2.223,
+            "voltage_v": 12.011,
+            "current_a": 4.899,
+            "power_w": 58.85,
+            "fan_rpm": 2908
+          },
+          "filtered": {
+            "temperature_c": 32.188,
+            "humidity_rh_pct": 46.17,
+            "airflow_m_s": 1.678,
+            "voltage_v": 12.013,
+            "current_a": 4.709,
+            "power_w": 56.57,
+            "fan_rpm": 2193
+          },
+          "quality": {
+            "temperature_c": "GOOD",
+            "humidity_rh_pct": "GOOD",
+            "airflow_m_s": "GOOD",
+            "voltage_v": "GOOD",
+            "current_a": "GOOD",
+            "power_w": "GOOD",
+            "fan_rpm": "GOOD"
+          },
+          "states": {
+            "temperature_c": "CRITICAL",
+            "airflow_m_s": "NORMAL",
+            "power_w": "NORMAL",
+            "humidity_rh_pct": "NORMAL",
+            "fan_rpm": "NORMAL",
+            "voltage_v": "NORMAL",
+            "current_a": "NORMAL",
+            "trend": "WARNING"
+          },
+          "slope_c_s": 1.1500833333333336,
+          "rpm_ratio": 0.7652631578947369,
+          "actuator": {
+            "fan_pwm_pct": 100,
+            "mode": "AUTO",
+            "local_override": "Emergency thermal protection"
+          },
+          "source": "simulated",
+          "sequence": 17,
+          "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+        },
+        "reason": "Verify temperature, trend, actual rotation, airflow and any implicated electrical load",
+        "worst": 32.938,
+        "last_command": {
+          "id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+          "status": "acknowledged"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "t": 1795345793.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+      "type": "ACTUATOR_VERIFIED",
+      "detail": {
+        "ack_time": 1795345784,
+        "pwm": 100,
+        "window_s": 8,
+        "deadline_s": 40,
+        "stable_since": 1795345785.0,
+        "last_t": 1795345793.0,
+        "rpm_at_ack": 2193.0,
+        "after": {
+          "t": 1795345793.0,
+          "fan_rpm": 3792,
+          "airflow_m_s": 2.893,
+          "temperature_c": 35.109,
+          "pwm": 100
+        },
+        "reason": "Measured RPM and airflow sustained the requested fan response"
+      }
+    },
+    {
+      "id": 24,
+      "t": 1795345823.0,
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "command": null,
+      "type": "VERIFICATION_UNRESOLVED",
+      "detail": {
+        "window_s": 8,
+        "deadline_s": 40,
+        "stable_since": null,
+        "samples": 0,
+        "last_sample": 1795345823.0,
+        "after": {
+          "t": 1795345823.0,
+          "values": {
+            "temperature_c": 36.402,
+            "humidity_rh_pct": 45.89,
+            "airflow_m_s": 2.898,
+            "voltage_v": 11.994,
+            "current_a": 4.808,
+            "power_w": 57.67,
+            "fan_rpm": 3800
+          },
+          "raw_values": {
+            "temperature_c": 36.402,
+            "humidity_rh_pct": 45.89,
+            "airflow_m_s": 2.898,
+            "voltage_v": 11.994,
+            "current_a": 4.808,
+            "power_w": 57.67,
+            "fan_rpm": 3800
+          },
+          "filtered": {
+            "temperature_c": 36.391,
+            "humidity_rh_pct": 45.87,
+            "airflow_m_s": 2.898,
+            "voltage_v": 11.993,
+            "current_a": 4.799,
+            "power_w": 57.55,
+            "fan_rpm": 3800
+          },
+          "quality": {
+            "temperature_c": "GOOD",
+            "humidity_rh_pct": "GOOD",
+            "airflow_m_s": "GOOD",
+            "voltage_v": "GOOD",
+            "current_a": "GOOD",
+            "power_w": "GOOD",
+            "fan_rpm": "GOOD"
+          },
+          "states": {
+            "temperature_c": "CRITICAL",
+            "airflow_m_s": "NORMAL",
+            "power_w": "NORMAL",
+            "humidity_rh_pct": "NORMAL",
+            "fan_rpm": "NORMAL",
+            "voltage_v": "NORMAL",
+            "current_a": "NORMAL",
+            "trend": "NORMAL"
+          },
+          "slope_c_s": 0.012399999999999996,
+          "rpm_ratio": 1.0,
+          "actuator": {
+            "fan_pwm_pct": 100,
+            "mode": "AUTO",
+            "local_override": "Emergency thermal protection"
+          },
+          "source": "simulated",
+          "sequence": 55,
+          "boot_id": "e2b156de-9e2f-4bc5-9c08-3db622eaac49"
+        },
+        "reason": "Verify temperature, trend, actual rotation, airflow and any implicated electrical load",
+        "worst": 36.402,
+        "last_command": {
+          "id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+          "status": "acknowledged"
+        }
+      }
+    }
+  ],
+  "commands": [
+    {
+      "id": "8008f462-808c-4925-a36e-4c70c123585b",
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "issued": 1795345783.0,
+      "expires": 1795345791.0,
+      "payload": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "8008f462-808c-4925-a36e-4c70c123585b",
+        "issued_at": "2026-11-22T11:09:43Z",
+        "expires_at": "2026-11-22T11:09:51Z",
+        "action": "SET_FAN_PWM",
+        "target_pwm_pct": 66,
+        "reason": "Thermal control",
+        "mode": "AUTO"
+      },
+      "status": "acknowledged",
+      "attempts": 1,
+      "last_try": 1795345783.0,
+      "ack": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "8008f462-808c-4925-a36e-4c70c123585b",
+        "timestamp": "2026-11-22T11:09:43Z",
+        "accepted": true,
+        "applied_pwm_pct": 66,
+        "fan_rpm": 1941.0,
+        "reason": "applied"
+      },
+      "measured_response": {
+        "status": "INCONCLUSIVE",
+        "ack_time": 1795345783,
+        "pwm": 66,
+        "window_s": 8,
+        "deadline_s": 40,
+        "stable_since": null,
+        "last_t": 1795345784.0,
+        "rpm_at_ack": 1941.0,
+        "after": {
+          "t": 1795345784.0,
+          "fan_rpm": 2193,
+          "airflow_m_s": 1.678,
+          "temperature_c": 32.188,
+          "pwm": 66
+        },
+        "reason": "A different target superseded this command during its observation window"
+      }
+    },
+    {
+      "id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+      "node": "sim-01",
+      "incident": "INC-79C00F74962F",
+      "issued": 1795345784.0,
+      "expires": 1795345792.0,
+      "payload": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+        "issued_at": "2026-11-22T11:09:44Z",
+        "expires_at": "2026-11-22T11:09:52Z",
+        "action": "SET_FAN_PWM",
+        "target_pwm_pct": 100,
+        "reason": "Emergency thermal protection",
+        "mode": "AUTO"
+      },
+      "status": "acknowledged",
+      "attempts": 1,
+      "last_try": 1795345784.0,
+      "ack": {
+        "schema_version": "1.0",
+        "node_id": "sim-01",
+        "command_id": "28e06256-76a8-4316-8e39-35cc9b1a4787",
+        "timestamp": "2026-11-22T11:09:44Z",
+        "accepted": true,
+        "applied_pwm_pct": 100,
+        "fan_rpm": 2193.0,
+        "reason": "applied"
+      },
+      "measured_response": {
+        "status": "VERIFIED",
+        "ack_time": 1795345784,
+        "pwm": 100,
+        "window_s": 8,
+        "deadline_s": 40,
+        "stable_since": 1795345785.0,
+        "last_t": 1795345793.0,
+        "rpm_at_ack": 2193.0,
+        "after": {
+          "t": 1795345793.0,
+          "fan_rpm": 3792,
+          "airflow_m_s": 2.893,
+          "temperature_c": 35.109,
+          "pwm": 100
+        },
+        "reason": "Measured RPM and airflow sustained the requested fan response"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+user inspector
+topic readwrite fleet/#
+
+pattern read fleet/%u/command
+pattern write fleet/%u/telemetry
+pattern write fleet/%u/command_ack
+pattern write fleet/%u/event
+pattern write fleet/%u/status
+pattern read fleet/backend/status

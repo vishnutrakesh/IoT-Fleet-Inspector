@@ -1,0 +1,1232 @@
+[
+ {
+  "fault": "heat",
+  "original": {
+   "fault": "heat",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 26.864,
+    "pwm": 52,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 21,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 32.56,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.9,
+    "current": 4.83,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 35,
+   "fan_reversals": 3,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 35
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "heat",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 26.309,
+    "pwm": 53,
+    "load": 80,
+    "health": "NORMAL",
+    "state": "RECOVERING"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 21,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 32.72,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.9,
+    "current": 4.82,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 31,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 35
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "early_trend",
+  "original": {
+   "fault": "early_trend",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 27.318,
+    "pwm": 59,
+    "load": 100,
+    "health": "RECOVERING",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 27.45,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 56.6,
+    "current": 4.71,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 16,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 16
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "early_trend",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 26.806,
+    "pwm": 69,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "RECOVERING"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 27.39,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.0,
+    "current": 4.74,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 24,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 24
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "blockage",
+  "original": {
+   "fault": "blockage",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 30.706,
+    "pwm": 100,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 87,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 31.03,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 59.5,
+    "current": 4.95,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 50,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "airflow",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 50
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "blockage",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 28.123,
+    "pwm": 74,
+    "load": 55,
+    "health": "CRITICAL",
+    "state": "CORRECTING"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 83,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 29.5,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 55.4,
+    "current": 4.62,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 33,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "airflow",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 47
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "fan_failure",
+  "original": {
+   "fault": "fan_failure",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 31.79,
+    "pwm": 100,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 88,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 32.14,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 59.5,
+    "current": 4.95,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 42,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "fan",
+     "RECOVERED",
+     "CRITICAL"
+    ],
+    [
+     "airflow",
+     "RECOVERED",
+     "CRITICAL"
+    ],
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 43
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "fan_failure",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 28.399,
+    "pwm": 73,
+    "load": 50,
+    "health": "CRITICAL",
+    "state": "CORRECTING"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 83,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 29.82,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 55.4,
+    "current": 4.61,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 23,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "fan",
+     "RECOVERED",
+     "CRITICAL"
+    ],
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 38
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "degradation",
+  "original": {
+   "fault": "degradation",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 28.502,
+    "pwm": 76,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 75,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 28.8,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.7,
+    "current": 4.8,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 33,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "fan",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 33
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "degradation",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 27.691,
+    "pwm": 100,
+    "load": 90,
+    "health": "CRITICAL",
+    "state": "CORRECTING"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 6,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 28.02,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.8,
+    "current": 4.82,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 37,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "fan",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 40
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "power",
+  "original": {
+   "fault": "power",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 28.831,
+    "pwm": 77,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 86,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 28.95,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 162.8,
+    "current": 13.55,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 25,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "power",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 25
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "power",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 26.204,
+    "pwm": 50,
+    "load": 42,
+    "health": "RECOVERING",
+    "state": "RECOVERING"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 26.38,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 159.3,
+    "current": 13.27,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 5,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "current",
+     "RECOVERED",
+     "CRITICAL"
+    ],
+    [
+     "power",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 13,
+    "failed": 2
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "humidity_high",
+  "original": {
+   "fault": "humidity_high",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 24.905,
+    "pwm": 42,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 91,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 94.2,
+    "rh_min": 45.8,
+    "power": 55.4,
+    "current": 4.61,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 0,
+   "fan_reversals": 0,
+   "incidents": [
+    [
+     "humidity",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {},
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "humidity_high",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 23.536,
+    "pwm": 85,
+    "load": 100,
+    "health": "WARNING",
+    "state": "CORRECTING"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 89,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 88.2,
+    "rh_min": 45.8,
+    "power": 58.4,
+    "current": 4.86,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 27,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "humidity",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 27
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "humidity_low",
+  "original": {
+   "fault": "humidity_low",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 24.905,
+    "pwm": 42,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 91,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 46.2,
+    "rh_min": 7.8,
+    "power": 55.4,
+    "current": 4.61,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 0,
+   "fan_reversals": 0,
+   "incidents": [
+    [
+     "humidity",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {},
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "humidity_low",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 24.906,
+    "pwm": 42,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": "ALERT"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 91,
+   "peaks": {
+    "temp": 25.11,
+    "rh_max": 46.2,
+    "rh_min": 7.8,
+    "power": 55.4,
+    "current": 4.61,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 8,
+   "fan_reversals": 3,
+   "incidents": [
+    [
+     "humidity",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 8
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "undervoltage",
+  "original": {
+   "error": "fault not supported"
+  },
+  "now": {
+   "fault": "undervoltage",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 24.905,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 55.4,
+    "current": 5.03,
+    "v_min": 11.01,
+    "v_max": 12.02
+   },
+   "fan_moves": 0,
+   "fan_reversals": 0,
+   "incidents": [],
+   "open_incidents": 0,
+   "commands": {},
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "overvoltage",
+  "original": {
+   "error": "fault not supported"
+  },
+  "now": {
+   "fault": "overvoltage",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 21.982,
+    "pwm": 100,
+    "load": 0,
+    "health": "CRITICAL",
+    "state": "SAFE_STATE"
+   },
+   "after": {
+    "temp": 22.049,
+    "pwm": 100,
+    "load": 0,
+    "health": "NORMAL",
+    "state": "SAFE_STATE",
+    "override": "Safe state (latched)"
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 55.4,
+    "current": 4.61,
+    "v_min": 11.98,
+    "v_max": 14.22
+   },
+   "fan_moves": 1,
+   "fan_reversals": 0,
+   "incidents": [
+    [
+     "voltage",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 2
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "ambient_rise",
+  "original": {
+   "error": "fault not supported"
+  },
+  "now": {
+   "fault": "ambient_rise",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 32.242,
+    "pwm": 100,
+    "load": 20,
+    "health": "CRITICAL",
+    "state": "EMERGENCY"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 92,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 32.55,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.2,
+    "current": 4.77,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 37,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 56
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "failed_cooling",
+  "original": {
+   "fault": "failed_cooling",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 36.465,
+    "pwm": 100,
+    "load": 100,
+    "health": "CRITICAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 99,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 36.55,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 59.5,
+    "current": 4.95,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 24,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 24
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "failed_cooling",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 35.43,
+    "pwm": 100,
+    "load": 20,
+    "health": "CRITICAL",
+    "state": "EMERGENCY"
+   },
+   "after": {
+    "temp": 25.018,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 97,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 35.56,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.9,
+    "current": 4.82,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 32,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 48
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "sensor_disconnect",
+  "original": {
+   "fault": "sensor_disconnect",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": null,
+    "pwm": 75,
+    "load": 100,
+    "health": "FAULT",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 57.7,
+    "current": 4.8,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 12,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "sensor:temperature_c",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 12
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "sensor_disconnect",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": null,
+    "pwm": 100,
+    "load": 20,
+    "health": "FAULT",
+    "state": "FAILSAFE"
+   },
+   "after": {
+    "temp": 25.017,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 56.6,
+    "current": 4.72,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 31,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "sensor:temperature_c",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 40
+   },
+   "fault_closed": true
+  }
+ },
+ {
+  "fault": "network",
+  "original": {
+   "fault": "network",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 25.041,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": null,
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 55.4,
+    "current": 4.61,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 4,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "connectivity",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 4
+   },
+   "fault_closed": true
+  },
+  "now": {
+   "fault": "network",
+   "severity": 1.0,
+   "baseline_pwm": 42,
+   "during": {
+    "temp": 25.041,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL"
+   },
+   "after": {
+    "temp": 25.019,
+    "pwm": 42,
+    "load": 100,
+    "health": "NORMAL",
+    "state": "NOMINAL",
+    "override": null
+   },
+   "seconds_above_temp_warn": 0,
+   "seconds_rh_out_of_band": 0,
+   "peaks": {
+    "temp": 25.06,
+    "rh_max": 46.2,
+    "rh_min": 45.8,
+    "power": 55.4,
+    "current": 4.61,
+    "v_min": 11.98,
+    "v_max": 12.02
+   },
+   "fan_moves": 5,
+   "fan_reversals": 1,
+   "incidents": [
+    [
+     "thermal",
+     "RECOVERED",
+     "WARNING"
+    ],
+    [
+     "connectivity",
+     "RECOVERED",
+     "CRITICAL"
+    ]
+   ],
+   "open_incidents": 0,
+   "commands": {
+    "acknowledged": 5
+   },
+   "fault_closed": true
+  }
+ }
+]
