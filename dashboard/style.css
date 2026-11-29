@@ -1,0 +1,88 @@
+/* Fleet Inspector · dashboard styles
+   Operate-mode UI: quiet surfaces, one accent, tabular numerals, clear hierarchy. */
+:root{
+  --bg:#10171d; --surface:#141d24; --surface-2:#182229; --line:#25333b; --line-soft:#1f2b32;
+  --text:#e5eeef; --text-2:#aebdc3; --text-3:#8a9ba2; --accent:#62d8b1; --accent-soft:rgba(98,216,177,.12);
+  --radius:12px; --radius-sm:8px;
+}
+
+/* Layout */
+.block-container{max-width:1480px;padding-top:2rem;padding-bottom:3rem}
+[data-testid=stHeader]{background:transparent}
+[data-testid=stAppViewContainer] .stApp,.stApp{font-feature-settings:"tnum" 1,"cv11" 1}
+
+/* Type */
+h1,h2,h3{letter-spacing:-.02em;color:var(--text)}
+h1{font-size:1.65rem!important;font-weight:650!important;padding:0 0 .35rem!important;margin-bottom:.35rem}
+h2{font-size:1.2rem!important;font-weight:620!important}
+h3{font-size:1rem!important;font-weight:620!important;padding:.1rem 0 .3rem!important}
+.ey{font-size:.7rem;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--text-3)}
+.muted,.kpi small{color:var(--text-3);font-size:.78rem}
+[data-testid=stCaptionContainer],.stCaption{color:var(--text-3)}
+
+/* Sidebar */
+[data-testid=stSidebar] [data-testid=stElementContainer]:has([data-testid=stRadio]),[data-testid=stSidebar] [data-testid=stRadio]{width:100%!important}
+[data-testid=stSidebar]{background:#0f161b;border-right:1px solid var(--line-soft)}
+[data-testid=stSidebar] hr{margin:.9rem 0;border-color:var(--line-soft)}
+.brand{display:flex;align-items:center;gap:11px;color:#edf5f4;font-size:1.05rem;font-weight:680;letter-spacing:-.02em;margin:0 0 1.25rem}
+.mark{display:inline-flex;gap:3px;align-items:center;justify-content:center;width:32px;height:32px;background:#174439;border:1px solid #286351;border-radius:8px}
+.mark b{background:#88e7c7;border-radius:1px;width:3px;height:9px}.mark b:nth-child(2){height:18px}.mark b:nth-child(3){height:13px}
+[data-testid=stSidebar] [data-testid=stRadio]>label{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--text-3)}
+[data-testid=stSidebar] [data-testid=stRadio] [role=radiogroup]{gap:2px;width:100%}
+[data-testid=stSidebar] [data-testid=stRadio] [role=radiogroup]>label{width:100%;box-sizing:border-box}
+[data-testid=stSidebar] [data-testid=stRadio] label[data-baseweb=radio]{padding:7px 10px;margin:0;border-radius:var(--radius-sm);width:100%;transition:background .12s}
+[data-testid=stSidebar] [data-testid=stRadio] label[data-baseweb=radio]>div:first-child{display:none}
+[data-testid=stSidebar] [data-testid=stRadio] label[data-baseweb=radio] p{color:var(--text-2);font-size:.9rem}
+[data-testid=stSidebar] [data-testid=stRadio] label[data-baseweb=radio]:hover{background:rgba(255,255,255,.04)}
+[data-testid=stSidebar] [data-testid=stRadio] label[data-baseweb=radio]:has(input:checked){background:var(--accent-soft);box-shadow:inset 2px 0 0 var(--accent)}
+[data-testid=stSidebar] [data-testid=stRadio] label[data-baseweb=radio]:has(input:checked) p{color:var(--text);font-weight:600}
+[data-testid=stSidebar] .stCaption,[data-testid=stSidebar] [data-testid=stCaptionContainer]{font-size:.76rem;line-height:1.5}
+
+/* Surfaces */
+[data-testid=stVerticalBlockBorderWrapper]{border-color:var(--line)!important;border-radius:var(--radius)!important;padding:.55rem .5rem .45rem}
+[data-testid=stVerticalBlockBorderWrapper]:has(>div>[data-testid=stVerticalBlock]){background:var(--surface)}
+[data-testid=stVerticalBlockBorderWrapper] [data-testid=stVerticalBlockBorderWrapper]{background:transparent!important;border-color:var(--line-soft)!important;border-radius:10px!important;padding:.25rem .15rem}
+[data-testid=stExpander] details{border-color:var(--line-soft)!important;border-radius:10px!important;background:transparent}
+[data-testid=stExpander] summary{font-size:.9rem}
+[data-testid=stForm]{border-color:var(--line)!important;border-radius:var(--radius)!important;background:var(--surface)}
+[data-testid=stAlert]{border-radius:10px}
+
+/* KPI tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:.4rem 0 .6rem}
+.kpi{border:1px solid var(--line);border-radius:var(--radius);padding:15px 18px 14px;background:var(--surface);min-width:0}
+.kpi strong{display:block;font-size:1.7rem;letter-spacing:-.035em;font-weight:620;line-height:1.2;color:#eef6f5;margin:.4rem 0 .3rem;font-variant-numeric:tabular-nums}
+[data-testid=stMetric]{border:1px solid var(--line);border-radius:var(--radius);padding:13px 18px;background:var(--surface)}
+[data-testid=stMetricLabel]{color:var(--text-3);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+[data-testid=stMetricValue]{font-size:1.7rem;font-weight:620;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+
+/* Status tags */
+.tag{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:color-mix(in srgb,currentColor 13%,transparent);border-radius:999px;padding:2px 9px 2px 8px;font-size:.74rem;font-weight:620;line-height:1.5}
+.tag i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.modepill{display:inline-flex;align-items:center;gap:8px;border:1px solid;border-radius:999px;padding:3px 11px;font-size:.7rem;font-weight:700;letter-spacing:.08em;margin:.1rem 0 .3rem;background:color-mix(in srgb,currentColor 8%,transparent)}
+.modepill i{width:7px;height:7px;border-radius:50%}
+.phase{margin:.1rem 0 .4rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* Tables (override Streamlit's default markdown gridlines) */
+.gridwrap{overflow-x:auto;border:1px solid var(--line-soft);border-radius:10px}
+.grid{width:100%;border-collapse:collapse;font-size:.86rem;margin:0}
+.grid th,.grid td{border:0;border-bottom:1px solid var(--line-soft);text-align:left;white-space:nowrap}
+.grid th{color:var(--text-3);font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:10px 14px;background:rgba(255,255,255,.02);border-bottom-color:var(--line)}
+.grid td{padding:10px 14px;color:#dfeaea;font-variant-numeric:tabular-nums}
+.grid tbody tr:last-child td{border-bottom:0}
+.grid tbody tr:hover td{background:rgba(255,255,255,.025)}
+
+/* Controls */
+[data-testid=stSelectbox] [data-baseweb=select]>div,[data-testid=stNumberInput] input,[data-testid=stTextInput] input{border-radius:var(--radius-sm)!important}
+[data-testid=stWidgetLabel] p{color:var(--text-2);font-size:.82rem}
+.stButton>button,.stDownloadButton>button,[data-testid=stFormSubmitButton]>button{border-radius:var(--radius-sm);font-weight:550;border-color:var(--line);transition:border-color .12s,background .12s}
+.stButton>button:hover,.stDownloadButton>button:hover,[data-testid=stFormSubmitButton]>button:hover{border-color:var(--accent);color:var(--accent)}
+.stButton>button[kind=primary],[data-testid=stFormSubmitButton]>button[kind=primary]{color:#08231b}
+.stButton>button[kind=primary]:hover{color:#08231b;filter:brightness(1.06)}
+[data-testid=stTabs] [role=tab]{font-size:.88rem}
+
+@media(max-width:700px){
+  .block-container{padding:2.6rem .9rem 1rem}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .kpi{padding:11px 12px}.kpi strong{font-size:1.4rem}
+  h1{font-size:1.4rem!important}
+}

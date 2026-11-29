@@ -1,0 +1,51 @@
+# All timings are simulated seconds from a clean, warmed-up fleet.
+[[scenario]]
+id="S1"
+title="Overheating and recovery"
+duration=110
+faults=[{node="sim-01", kind="heat", severity=1.0}]
+[[scenario]]
+id="S2"
+title="Blocked intake with a turning fan"
+duration=75
+faults=[{node="sim-01", kind="blockage", severity=1.0}]
+[[scenario]]
+id="S3"
+title="Fan degradation"
+duration=75
+faults=[{node="sim-01", kind="degradation", severity=0.9}]
+[[scenario]]
+id="S4"
+title="Abnormal electrical load"
+duration=70
+faults=[{node="sim-01", kind="power", severity=1.0}]
+[[scenario]]
+id="S5"
+title="Environmental humidity"
+duration=70
+faults=[{node="sim-01", kind="humidity_high", severity=1.0}]
+[[scenario]]
+id="S6"
+title="Temperature sensor disconnected"
+duration=25
+faults=[{node="sim-01", kind="sensor_disconnect", sensor="temperature_c", severity=1.0}]
+[[scenario]]
+id="S7"
+title="Network isolation and local fallback"
+duration=22
+faults=[{node="sim-01", kind="network", severity=1.0}]
+[[scenario]]
+id="S8"
+title="Cooling cannot overcome heat input"
+duration=75
+faults=[{node="sim-01", kind="failed_cooling", severity=1.0}]
+[[scenario]]
+id="S9"
+title="Early rising trend"
+duration=24
+faults=[{node="sim-01", kind="early_trend", severity=1.0}]
+[[scenario]]
+id="S10"
+title="Independent concurrent faults"
+duration=65
+faults=[{node="sim-01",kind="humidity_low",severity=1.0},{node="sim-02",kind="blockage",severity=0.95},{node="sim-02",kind="power",severity=0.7}]
